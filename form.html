@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+	
+	<title> Login Form</title>
+	<style>
+       #registersection{
+       	display: flex;
+       	height: 95vh;
+       	align-items: center;
+			justify-content: center;
+			
+			
+       }
+
+		#regform{
+			width: 500px;
+
+            background-color: white;
+			border: 2px solid black;
+			padding: 30px;
+
+			border-radius: 20px;
+			box-shadow: 5px 5px 2px grey;
+			cursor: auto;
+			    }
+
+		#regform:hover{
+			background-color: black;
+			color: white;
+			transition: 1s;
+		}	    
+
+    #regform input{
+    	width: 100%;
+    	padding: 10px;
+    	margin-bottom:5px;
+    	box-sizing: border-box;
+    	border-radius: 5px;
+    }
+
+    #btn{
+          
+          text-align: center;
+    }
+    button{
+    	background-color:grey;
+    	color: whitesmoke;
+    	padding: 8px;
+    	border-radius: 50px;
+    	transition: background-color 0.5s;
+
+    }
+    button:hover{
+    	background-color:black;
+    }
+    #rh{
+    	font-size: 20px;
+    	font-family: sans-serif;
+    	text-shadow: 3px 2px 3px darkgray;
+    	text-align: center;
+    }
+	</style>
+</head>
+<body>
+	<div id="registersection">
+	<form id="regform">
+		<p id="rh">REGISTER HERE</p>
+<input type="text" placeholder="Full name">
+<input type="email" placeholder="email">
+<input type="password" placeholder="Password">
+<input type="tel" placeholder="Contact no">
+<div id="btn">
+<button >Register</button>
+</div>
+</form>
+</div>
+</body>
+</html>
